@@ -96,9 +96,6 @@ export default function Lesson() {
         </ul>
       ) : <Pending />}
 
-      <h2>Exercícios opcionais</h2>
-      {media.exercises?.length ? <ol>{media.exercises.map((e) => <li key={e}>{e}</li>)}</ol> : <Pending />}
-
       {m.number === 10 && <p><Link to="/projeto" className="btn">Ir para o projeto prático</Link></p>}
 
             <button type="button" className="btn" aria-pressed={concluida} onClick={() => toggle(m.slug)}>
