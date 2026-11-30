@@ -12,47 +12,41 @@ export const MEDIA: Record<string, ModuleMedia> = {
   "o-que-e-ihc": {
      videoUrl: `${import.meta.env.BASE_URL}videos/modulo1.mp4`,
     materials: [
-      { label: "NN/g — Usability 101: Introduction to Usability", url: "https://www.nngroup.com/articles/usability-101-introduction-to-usability/" },
-      { label: "Interaction Design Foundation — Human-Computer Interaction", url: "https://www.interaction-design.org/literature/topics/human-computer-interaction" },
+      { label: "O que é interação humano-computador (IHC)?", url: "https://www.figma.com/resource-library/human-computer-interaction/" },
+      { label: "Introdução à Acessibilidade na Web — W3C", url: "https://www.w3.org/WAI/fundamentals/accessibility-intro/pt-BR" },
     ],
   },
   "boa-interface": {
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo2.mp4`,
     materials: [
       { label: "10 Heurísticas de Nielsen", url: "https://www.softdesign.com.br/blog/heuristicas-de-nielsen/" },
-      { label: "NN/g — 10 Usability Heuristics (original, em inglês)", url: "https://www.nngroup.com/articles/ten-usability-heuristics/" },
+      { label: "Desenvolvimento e aplicação de modelo descritivo-normativo análise de websites", url: "https://apps.univesp.br/recursos-para-um-bom-design/" },
     ],
   },
   "hierarquia-visual":{
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo3.mp4`,
     materials: [
-      { label: "NN/g — Visual Hierarchy", url: "https://www.nngroup.com/articles/visual-hierarchy-ux-definition/" },
-      { label: "NN/g — Gestalt: proximidade", url: "https://www.nngroup.com/articles/gestalt-proximity/" },
-      { label: "Laws of UX", url: "https://lawsofux.com/" }
+      { label: "O que é Hierarquia visual: o que é, por que importa e como ela organiza a percepção", url: "https://4ed.com.br/dicionario/hierarquia-visual/" },
+      { label: "12 Princípios básicos de hierarquia visual que você precisa saber", url: "https://visme.co/blog/pt-br/hierarquia-visual/" },
     ]
   },
   "cores-e-contraste": {
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo4.mp4`,
     materials: [
-      { label: "WCAG 2.2 — Recomendação do W3C", url: "https://www.w3.org/TR/WCAG22/" },
-      { label: "WebAIM Contrast Checker", url: "https://webaim.org/resources/contrastchecker/" },
-      { label: "W3C — Entendendo o contraste mínimo", url: "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" },
+      { label: "Acessibilidade e contraste de cores: o que é e como aplicar no seu site", url: "https://www.iubenda.com/pt-br/help/185090-acessibilidade-e-contraste-de-cores-o-que-e-e-como-aplicar-no-seu-site/" },
+      { label: "Contraste, Cor e Tipografia", url: "https://www.enap.gov.br/educacao-e-capacitacao/rotas/capsulas/contraste-cor-e-tipografia/" },
     ],
   },
   tipografia: {
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo5.mp4`,
     materials: [
-      { label: "MDN — clamp()", url: "https://developer.mozilla.org/en-US/docs/Web/CSS/clamp" },
-      { label: "Atkinson Hyperlegible — Braille Institute", url: "https://www.brailleinstitute.org/freefont/" },
-      { label: "Google Fonts Knowledge", url: "https://fonts.google.com/knowledge" },
+      { label: "Tipografia em design", url: "https://www.figma.com/pt-br/resource-library/tipografia-em-design/" },
     ],
   },
   "botoes-e-feedback": {
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo6.mp4`,
     materials: [
-      { label: "MDN — ARIA", url: "https://developer.mozilla.org/pt-BR/docs/Web/Accessibility/ARIA?" },
-      { label: "W3C — Tamanho mínimo de alvo (WCAG 2.2)", url: "https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html" },
-      { label: "NN/g — Response Times: The 3 Important Limits", url: "https://www.nngroup.com/articles/response-times-3-important-limits/" },
+      { label: "10 exemplos de botões de feedback para sites", url: "https://usersnap.com/blog/website-feedback-button/" },
     ],
   },
   "navegacao": {
@@ -65,10 +59,9 @@ export const MEDIA: Record<string, ModuleMedia> = {
   acessibilidade: {
     videoUrl: `${import.meta.env.BASE_URL}videos/modulo8.mp4`,
     materials: [
-      { label: "eMAG — Modelo de Acessibilidade em Governo Eletrônico", url: "https://emag.governoeletronico.gov.br/" },
-      { label: "W3C Web Accessibility Initiative", url: "https://www.w3.org/WAI/" },
-      { label: "W3C — Introdução à acessibilidade na web", url: "https://www.w3.org/WAI/fundamentals/accessibility-intro/" },
-      { label: "WCAG 2.2 — Referência rápida", url: "https://www.w3.org/WAI/WCAG22/quickref/" },
+      { label: "acessibilidade-digital", url: "https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital" },
+      { label: "Acessibilidade para sites", url: "https://materiais.equalweb.com.br/conformidade-legal-e-autoridade-digital?utm_source=google&utm_medium=cpc&utm_campaign=rcs-pesquisa-alta-intencao&utm_content=199528894042&utm_term=accessibility&gad_source=1&gad_campaignid=23988815228&gbraid=0AAAAADO4gyugM4dfgjyr4EzD3SJbQq91L&gclid=Cj0KCQiA2rTYBhDKARIsAG12Uak2lcLjFCjmV1sXcrIOZsBnMTLw21K9BP7EelRSC1TyFQSI7IaqkwUaAs42EALw_wcB" },
+      { label: "As 5 principais ferramentas de acessibilidade para websites", url: "https://www.pertodigital.com.br/blog/as-5-principais-ferramentas-de-acessibilidade-para-websites" },
     ],
   },
   "dark-patterns": {
@@ -85,8 +78,5 @@ export const MEDIA: Record<string, ModuleMedia> = {
     ]
   },
 };
-
-// Link do projeto publicado no GitHub Pages (deixe vazio até ter o link).
-export const FINAL_PROJECT_URL = "";
 
 export const getMedia = (slug: string): ModuleMedia => MEDIA[slug] ?? {};
