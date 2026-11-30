@@ -50,7 +50,6 @@ export default function Lesson() {
 
       <div className="container narrow page">
       <Video src={media.videoUrl} captions={media.captionsUrl} title={m.title} />
-      {media.videoUrl && !media.captionsUrl && <p><small>Legendas em preparação.</small></p>}
 
       <h2>Objetivos de aprendizagem</h2>
       <ul>{m.objectives.map((o) => <li key={o}>{o}</li>)}</ul>
