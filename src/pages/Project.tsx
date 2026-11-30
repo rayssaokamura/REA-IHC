@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { FINAL_PROJECT_URL } from "../media";
 
 const OPTIONS = ["Insatisfeito", "Neutro", "Satisfeito"];
 
@@ -90,12 +89,6 @@ export default function Project() {
       <h2>Ponto de partida</h2>
       <pre tabIndex={0} aria-label="Exemplo de código HTML e JavaScript"><code>{SNIPPET}</code></pre>
 
-      <h2>Projeto publicado</h2>
-      {FINAL_PROJECT_URL ? (
-        <a href={FINAL_PROJECT_URL} target="_blank" rel="noreferrer" className="btn">
-          Ver no GitHub Pages<span className="sr-only"> (abre em nova aba)</span>
-        </a>
-      ) : <p className="muted-box">O link para o projeto no GitHub Pages será adicionado em breve.</p>}
       </div>
     </>
   );
